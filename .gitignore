@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# Local Claude Code settings
+.claude/settings.local.json

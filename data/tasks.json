@@ -1,0 +1,64 @@
+[
+  {
+    "id": "8b63e661-1de6-4ce0-ba78-c551258d3030",
+    "text": "ldfasdf",
+    "completed": true,
+    "createdAt": "2026-07-24T04:11:26.470Z",
+    "completedAt": "2026-07-24T04:11:40.153Z"
+  },
+  {
+    "id": "9b5498de-b5f0-4216-85e6-84a4dd962397",
+    "text": "lpl",
+    "completed": false,
+    "createdAt": "2026-07-24T04:38:00.189Z"
+  },
+  {
+    "id": "75244589-6944-4904-93bc-bdf63dc334cc",
+    "text": "pl",
+    "completed": false,
+    "createdAt": "2026-07-24T04:38:02.189Z"
+  },
+  {
+    "id": "ac76831e-f9a7-4bcd-8994-aacd60587e80",
+    "text": "frfrfr-fanny",
+    "completed": true,
+    "createdAt": "2026-07-24T12:57:43.132Z",
+    "completedAt": "2026-07-24T12:57:47.599Z"
+  },
+  {
+    "id": "7c8e60d2-0edd-49c4-9795-d7a9c92685d9",
+    "text": "dejar documento a diga",
+    "completed": true,
+    "createdAt": "2026-07-24T13:12:39.568Z",
+    "reminderAt": "2026-07-24T13:14:00.000Z",
+    "completedAt": "2026-07-24T13:14:32.516Z"
+  },
+  {
+    "id": "5d8b056c-079c-4d89-b33a-b790a3f9b1c6",
+    "text": "ir con yana para levantar observaciones en los pedidos bienes",
+    "completed": false,
+    "createdAt": "2026-07-24T21:56:06.913Z",
+    "reminderAt": null
+  },
+  {
+    "id": "11265679-1ab7-46ca-9858-1e1a05dd1fa6",
+    "text": "hacer correr conformidad con vb de inspeccion y en diga",
+    "completed": false,
+    "createdAt": "2026-07-24T21:56:38.864Z",
+    "reminderAt": null
+  },
+  {
+    "id": "99b04833-d29e-4af6-9095-1dce9efbced8",
+    "text": "presentar a inspeccion el cronograma actualizado para iniciar el mantenimiento",
+    "completed": false,
+    "createdAt": "2026-07-24T22:03:13.252Z",
+    "reminderAt": null
+  },
+  {
+    "id": "eab4f18b-e4ce-413c-8e93-9964f81ad53b",
+    "text": "hacer seguimiento al servicio de utiles de oficina",
+    "completed": false,
+    "createdAt": "2026-07-24T22:03:23.870Z",
+    "reminderAt": null
+  }
+]
